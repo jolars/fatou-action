@@ -31,6 +31,8 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - uses: jolars/fatou-action@v1
+        with:
+          version: v1.0.0
 ```
 
 ### Pin fatou version
@@ -38,7 +40,7 @@ jobs:
 ```yaml
 - uses: jolars/fatou-action@v1
   with:
-    version: v0.7.0
+    version: v1.0.0
 ```
 
 ### Format only
